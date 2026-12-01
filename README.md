@@ -43,8 +43,9 @@ We describe additional details regarding the datasets on our [Zenodo data reposi
 The nnU-Net model used for technical validation was trained using [nnU-Net-for-Pathology](https://github.com/DIAGNijmegen/nnUNet-for-pathology), `nnunet_for_pathology_v2` branch, at commit [`ea9244701500adae7646c4cbcea6da4e38fb6efa`](https://github.com/DIAGNijmegen/nnUNet-for-pathology/commit/ea9244701500adae7646c4cbcea6da4e38fb6efa). The HED augmentation settings were taken from the preceding commit and set to `hem=0.05`, `eos=0.05`, `dab=0.05`, with a probability of `1`. We trained the networks using the `nnUNetTrainer_WSD_wei_i0_nnunet_aug_json` trainer variant. 
 
 ### Quickstart guide
-1. Download all data from Zenodo by running the `download_all.sh` shell script. All data is automatically organized in the directory layout as described above.
-2. To run code for running inference, build the [Docker](code/docker/Dockerfile). Then use the script: [`code/docker/run_inference.sh`](code/docker/run_inference.sh)
+1. Download the BEETLE dataset from Zenodo by running the `download_all.sh` shell script. All data is automatically organized in the directory layout as described above.
+2. **Download the TIGER WSIs separately.** The BEETLE development set includes 191 of the 195 WSIs from [TIGER WSIROIS](https://tiger.grand-challenge.org/Data/). The four excluded WSIs are listed in the [Zenodo dataset description](https://zenodo.org/records/22751764). All 195 WSIs are available through the [TIGER AWS Open Data Registry](https://registry.opendata.aws/tiger/).
+3. To run code for running inference, build the [Docker](code/docker/Dockerfile). Then use the script: [`code/docker/run_inference.sh`](code/docker/run_inference.sh)
 
 ### Citation & license
 This GitHub repository is released under the [Apache-2.0 license](LICENSE). The data of the BEETLE dataset is released under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) license.
