@@ -35,3 +35,6 @@ for archive in images.zip annotations.zip model.zip; do
 done
 
 echo "Download and extraction complete."
+echo ""
+echo "NOTE: The TIGER WSIs are not included in this download and must be downloaded separately."
+echo "See the README for instructions."
